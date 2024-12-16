@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "odpal",  // Your custom name
+            "type": "coreclr", // .NET Core debug type
+            "request": "launch",
+            "preLaunchTask": "dotnet: build", // This triggers the build task from tasks.json
+            "program": "D:/godot/Nowy folder/Godot_v4.3-stable_mono_win64/Godot_v4.3-stable_mono_win64.exe",
+            "cwd": "${workspaceFolder}",
+            "console": "internalConsole",
+            "stopAtEntry": false,
+            "args": ["--path", "${workspaceFolder}"]
+        }
+    ]
+}
