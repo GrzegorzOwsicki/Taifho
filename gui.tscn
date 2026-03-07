@@ -1,9 +1,10 @@
-[gd_scene load_steps=5 format=3 uid="uid://chjwmsaelglpe"]
+[gd_scene load_steps=6 format=3 uid="uid://chjwmsaelglpe"]
 
 [ext_resource type="Script" path="res://GUI.gd" id="1_05dgn"]
 [ext_resource type="Script" path="res://Bitboard.cs" id="2_bc7hc"]
 [ext_resource type="Script" path="res://DataHandlerCs.cs" id="3_3hb8l"]
 [ext_resource type="Script" path="res://GeneratePath.cs" id="4_as14m"]
+[ext_resource type="Script" path="res://DbHandler.cs" id="5_165q7"]
 
 [node name="GUI" type="Control"]
 layout_mode = 3
@@ -57,3 +58,6 @@ script = ExtResource("3_3hb8l")
 
 [node name="GeneratePath" type="Node" parent="."]
 script = ExtResource("4_as14m")
+
+[node name="DBHandler" type="Node" parent="."]
+script = ExtResource("5_165q7")

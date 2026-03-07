@@ -1,12 +1,9 @@
 using Godot;
 using System;
-using System.Data;
-using System.Linq;
-using System.Linq.Expressions;
 using System.Numerics;
 
 
-public partial class Bitboard : Godot.Node
+public partial class Bitboard : Node
 {
 	// Called when the node enters the scene tree for the first time.
 
